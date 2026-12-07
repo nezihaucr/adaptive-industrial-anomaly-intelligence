@@ -66,23 +66,21 @@ Adaptive-Industrial-Anomaly-Intelligence/
 │   ├── knn_ablation/
 │   ├── spatial_ablation/
 │   └── topk_pooling/
-├── features/
-├── knn_results/
-├── layerwise_results/
-├── memory_bank/
-├── multilayer_features/
-├── multilayer_memory_banks/
-├── test_features/
+├── notebooks/
+│   └── 01_dataset_exploration.ipynb
 ├── src/
 │   ├── baselines/
 │   ├── data/
 │   ├── evaluation/
 │   └── utils/
 ├── docs/
-├── README.md
+├── .gitignore
+└── README.md
 ```
 
-Note: the experiment outputs and cached feature artifacts are present in the project. Some modules under `src/` are currently scaffolding/placeholders and are not a complete executable implementation of the full pipeline. `src/data/inspection.py` contains the implemented dataset inspection utilities. The experiments were executed through the Colab workflow; this repository should not be treated as a fully packaged command-line application.
+Large cached feature tensors and memory banks are intentionally excluded from GitHub. They are required for rerunning the cached-feature experiments and are retained separately.
+
+Note: some modules under `src/` are currently scaffolding/placeholders and are not a complete executable implementation of the full pipeline. `src/data/inspection.py` contains the implemented dataset inspection utilities. The experiments were executed through the Colab workflow; this repository is not yet a fully packaged command-line application.
 
 ## Reproducibility notes
 
