@@ -1,0 +1,388 @@
+{
+  "experiment": "kNN distance and neighborhood ablation",
+  "k": 5,
+  "chunk_size": 512,
+  "pixel_resolution": "37x37",
+  "methods": {
+    "euclidean_k1": {
+      "image_auroc": 0.9568146246146616,
+      "image_ap": 0.9715689334340802,
+      "pixel_auroc": 0.9423858969385003,
+      "pixel_ap": 0.46859851524222584
+    },
+    "euclidean_k5": {
+      "image_auroc": 0.9528561006350874,
+      "image_ap": 0.9713420635529367,
+      "pixel_auroc": 0.9378983705760559,
+      "pixel_ap": 0.466759580583794
+    },
+    "cosine_k5": {
+      "image_auroc": 0.9557557099512588,
+      "image_ap": 0.9742045594925343,
+      "pixel_auroc": 0.93489495688402,
+      "pixel_ap": 0.47364959528441386
+    }
+  },
+  "category_results": [
+    {
+      "category": "bottle",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9944444444444445,
+      "image_ap": 0.9982662377724514,
+      "pixel_auroc": 0.9795306094310922,
+      "pixel_ap": 0.7415742440167218
+    },
+    {
+      "category": "bottle",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9873015873015873,
+      "image_ap": 0.9957888820686884,
+      "pixel_auroc": 0.9775636162431793,
+      "pixel_ap": 0.7361569161070922
+    },
+    {
+      "category": "bottle",
+      "method": "cosine_k5",
+      "image_auroc": 0.9976190476190476,
+      "image_ap": 0.9992440151090303,
+      "pixel_auroc": 0.9770703424381402,
+      "pixel_ap": 0.7530302742182268
+    },
+    {
+      "category": "cable",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9113568215892054,
+      "image_ap": 0.9551212509468521,
+      "pixel_auroc": 0.9259062710091955,
+      "pixel_ap": 0.5247626941248262
+    },
+    {
+      "category": "cable",
+      "method": "euclidean_k5",
+      "image_auroc": 0.920352323838081,
+      "image_ap": 0.9594848862207055,
+      "pixel_auroc": 0.9246946397976045,
+      "pixel_ap": 0.5500537387084639
+    },
+    {
+      "category": "cable",
+      "method": "cosine_k5",
+      "image_auroc": 0.9179160419790104,
+      "image_ap": 0.9593778574244837,
+      "pixel_auroc": 0.9097764453088014,
+      "pixel_ap": 0.5226987120148624
+    },
+    {
+      "category": "capsule",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9190267251695254,
+      "image_ap": 0.964035736016668,
+      "pixel_auroc": 0.9530272432975109,
+      "pixel_ap": 0.4504998602561674
+    },
+    {
+      "category": "capsule",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9170323095333068,
+      "image_ap": 0.9612161294523609,
+      "pixel_auroc": 0.9444254405694661,
+      "pixel_ap": 0.45790888509209743
+    },
+    {
+      "category": "capsule",
+      "method": "cosine_k5",
+      "image_auroc": 0.9258077383326686,
+      "image_ap": 0.9715755983790486,
+      "pixel_auroc": 0.9467605751588091,
+      "pixel_ap": 0.4443708513671317
+    },
+    {
+      "category": "carpet",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9678972712680578,
+      "image_ap": 0.9758022207990984,
+      "pixel_auroc": 0.9711566267327358,
+      "pixel_ap": 0.40032533255962444
+    },
+    {
+      "category": "carpet",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9670947030497592,
+      "image_ap": 0.9734301858427938,
+      "pixel_auroc": 0.9697836063446568,
+      "pixel_ap": 0.4052444523668946
+    },
+    {
+      "category": "carpet",
+      "method": "cosine_k5",
+      "image_auroc": 0.9947833065810594,
+      "image_ap": 0.9982576397239146,
+      "pixel_auroc": 0.9692614447930694,
+      "pixel_ap": 0.4121000670172091
+    },
+    {
+      "category": "grid",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9523809523809523,
+      "image_ap": 0.9445103242189983,
+      "pixel_auroc": 0.9922678013041653,
+      "pixel_ap": 0.4317757972658693
+    },
+    {
+      "category": "grid",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9523809523809523,
+      "image_ap": 0.9445103242189983,
+      "pixel_auroc": 0.9929200659960999,
+      "pixel_ap": 0.4452106080904359
+    },
+    {
+      "category": "grid",
+      "method": "cosine_k5",
+      "image_auroc": 0.9941520467836258,
+      "image_ap": 0.9978093408979012,
+      "pixel_auroc": 0.9922570305173305,
+      "pixel_ap": 0.4347250653347989
+    },
+    {
+      "category": "hazelnut",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9921428571428571,
+      "image_ap": 0.9957947907484417,
+      "pixel_auroc": 0.9912817335711122,
+      "pixel_ap": 0.6371458181455706
+    },
+    {
+      "category": "hazelnut",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9946428571428572,
+      "image_ap": 0.9971132786922259,
+      "pixel_auroc": 0.9912778176875803,
+      "pixel_ap": 0.6333517573454885
+    },
+    {
+      "category": "hazelnut",
+      "method": "cosine_k5",
+      "image_auroc": 0.9964285714285714,
+      "image_ap": 0.9981323840478766,
+      "pixel_auroc": 0.991491658336058,
+      "pixel_ap": 0.6545331156034557
+    },
+    {
+      "category": "leather",
+      "method": "euclidean_k1",
+      "image_auroc": 0.8936820652173914,
+      "image_ap": 0.9582005726016951,
+      "pixel_auroc": 0.9768993265188834,
+      "pixel_ap": 0.2259675769832842
+    },
+    {
+      "category": "leather",
+      "method": "euclidean_k5",
+      "image_auroc": 0.8491847826086958,
+      "image_ap": 0.9399486563384059,
+      "pixel_auroc": 0.9763390966481116,
+      "pixel_ap": 0.2175196418969422
+    },
+    {
+      "category": "leather",
+      "method": "cosine_k5",
+      "image_auroc": 0.8434103260869565,
+      "image_ap": 0.9204374769223065,
+      "pixel_auroc": 0.975871392428402,
+      "pixel_ap": 0.3227784644986761
+    },
+    {
+      "category": "metal_nut",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9956011730205279,
+      "image_ap": 0.9989949578414077,
+      "pixel_auroc": 0.950761379711586,
+      "pixel_ap": 0.7245641334733685
+    },
+    {
+      "category": "metal_nut",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9951124144672532,
+      "image_ap": 0.9988625188377633,
+      "pixel_auroc": 0.9462019026816048,
+      "pixel_ap": 0.7088373904759728
+    },
+    {
+      "category": "metal_nut",
+      "method": "cosine_k5",
+      "image_auroc": 0.9975562072336266,
+      "image_ap": 0.9994351978952184,
+      "pixel_auroc": 0.9451091502572895,
+      "pixel_ap": 0.707853586095188
+    },
+    {
+      "category": "pill",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9582651391162029,
+      "image_ap": 0.9909667025896904,
+      "pixel_auroc": 0.8678940122923153,
+      "pixel_ap": 0.47343834119427797
+    },
+    {
+      "category": "pill",
+      "method": "euclidean_k5",
+      "image_auroc": 0.955264593562466,
+      "image_ap": 0.9900877920315663,
+      "pixel_auroc": 0.8562082414950655,
+      "pixel_ap": 0.4678880638974502
+    },
+    {
+      "category": "pill",
+      "method": "cosine_k5",
+      "image_auroc": 0.9669939989088925,
+      "image_ap": 0.993577922167804,
+      "pixel_auroc": 0.8430878137988448,
+      "pixel_ap": 0.4443594197707599
+    },
+    {
+      "category": "screw",
+      "method": "euclidean_k1",
+      "image_auroc": 0.8786636605861857,
+      "image_ap": 0.9429150556702235,
+      "pixel_auroc": 0.936060139154234,
+      "pixel_ap": 0.19960448603693706
+    },
+    {
+      "category": "screw",
+      "method": "euclidean_k5",
+      "image_auroc": 0.8805083008813281,
+      "image_ap": 0.9473791545371842,
+      "pixel_auroc": 0.9339098779933913,
+      "pixel_ap": 0.202442609880255
+    },
+    {
+      "category": "screw",
+      "method": "cosine_k5",
+      "image_auroc": 0.8991596638655462,
+      "image_ap": 0.9578266793045062,
+      "pixel_auroc": 0.9361846798167407,
+      "pixel_ap": 0.22919195359947972
+    },
+    {
+      "category": "tile",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9967532467532468,
+      "image_ap": 0.9986759022002689,
+      "pixel_auroc": 0.9377481591775165,
+      "pixel_ap": 0.5390231520312329
+    },
+    {
+      "category": "tile",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9967532467532468,
+      "image_ap": 0.9986759022002689,
+      "pixel_auroc": 0.9370421390963625,
+      "pixel_ap": 0.5222634810726795
+    },
+    {
+      "category": "tile",
+      "method": "cosine_k5",
+      "image_auroc": 0.9938672438672439,
+      "image_ap": 0.9973966927954039,
+      "pixel_auroc": 0.9360568689912472,
+      "pixel_ap": 0.5634425704129931
+    },
+    {
+      "category": "toothbrush",
+      "method": "euclidean_k1",
+      "image_auroc": 1.0,
+      "image_ap": 0.9999999999999999,
+      "pixel_auroc": 0.9828313735273437,
+      "pixel_ap": 0.4337158880845185
+    },
+    {
+      "category": "toothbrush",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9833333333333334,
+      "image_ap": 0.993844696969697,
+      "pixel_auroc": 0.9813848418520482,
+      "pixel_ap": 0.4180854049831145
+    },
+    {
+      "category": "toothbrush",
+      "method": "cosine_k5",
+      "image_auroc": 0.9333333333333333,
+      "image_ap": 0.972446207018564,
+      "pixel_auroc": 0.9768631944273334,
+      "pixel_ap": 0.3655426046521583
+    },
+    {
+      "category": "transistor",
+      "method": "euclidean_k1",
+      "image_auroc": 0.90875,
+      "image_ap": 0.8550517944373861,
+      "pixel_auroc": 0.8503407789650195,
+      "pixel_ap": 0.3778485058567784
+    },
+    {
+      "category": "transistor",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9149999999999999,
+      "image_ap": 0.8756556559330868,
+      "pixel_auroc": 0.830874567041405,
+      "pixel_ap": 0.3605107397117647
+    },
+    {
+      "category": "transistor",
+      "method": "cosine_k5",
+      "image_auroc": 0.9070833333333332,
+      "image_ap": 0.8549782487964575,
+      "pixel_auroc": 0.8219988233433012,
+      "pixel_ap": 0.3418465507344572
+    },
+    {
+      "category": "wood",
+      "method": "euclidean_k1",
+      "image_auroc": 0.987719298245614,
+      "image_ap": 0.9963513786094432,
+      "pixel_auroc": 0.9113316673305635,
+      "pixel_ap": 0.5559614931816869
+    },
+    {
+      "category": "wood",
+      "method": "euclidean_k5",
+      "image_auroc": 0.98859649122807,
+      "image_ap": 0.9966741372586222,
+      "pixel_auroc": 0.9100242593474652,
+      "pixel_ap": 0.567691103169869
+    },
+    {
+      "category": "wood",
+      "method": "cosine_k5",
+      "image_auroc": 1.0,
+      "image_ap": 1.0,
+      "pixel_auroc": 0.902711527590006,
+      "pixel_ap": 0.5673597178116836
+    },
+    {
+      "category": "zipper",
+      "method": "euclidean_k1",
+      "image_auroc": 0.9955357142857143,
+      "image_ap": 0.9988470770585802,
+      "pixel_auroc": 0.9087513320542318,
+      "pixel_ap": 0.3127704054225253
+    },
+    {
+      "category": "zipper",
+      "method": "euclidean_k5",
+      "image_auroc": 0.9902836134453782,
+      "image_ap": 0.9974587526916815,
+      "pixel_auroc": 0.8958254458467959,
+      "pixel_ap": 0.30822891595839075
+    },
+    {
+      "category": "zipper",
+      "method": "cosine_k5",
+      "image_auroc": 0.9682247899159664,
+      "image_ap": 0.992573131905499,
+      "pixel_auroc": 0.8989234060549268,
+      "pixel_ap": 0.3409109761351282
+    }
+  ]
+}

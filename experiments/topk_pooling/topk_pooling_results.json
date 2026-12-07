@@ -1,0 +1,318 @@
+{
+    "selected_topk_fraction": 0.02,
+    "validation_results": [
+        {
+            "topk_fraction": 0.01,
+            "macro_image_auroc": 0.9755472733989475,
+            "macro_image_ap": 0.9833098443420012,
+            "selection_score": 0.9794285588704743
+        },
+        {
+            "topk_fraction": 0.02,
+            "macro_image_auroc": 0.9755282618266818,
+            "macro_image_ap": 0.9848368644787118,
+            "selection_score": 0.9801825631526968
+        },
+        {
+            "topk_fraction": 0.05,
+            "macro_image_auroc": 0.9719725236530407,
+            "macro_image_ap": 0.9853983252136147,
+            "selection_score": 0.9786854244333276
+        },
+        {
+            "topk_fraction": 0.1,
+            "macro_image_auroc": 0.9637145950018802,
+            "macro_image_ap": 0.9824816012745917,
+            "selection_score": 0.973098098138236
+        },
+        {
+            "topk_fraction": 0.2,
+            "macro_image_auroc": 0.9513694188303957,
+            "macro_image_ap": 0.9776411416752169,
+            "selection_score": 0.9645052802528062
+        },
+        {
+            "topk_fraction": 0.5,
+            "macro_image_auroc": 0.9205050317913738,
+            "macro_image_ap": 0.9633347272740096,
+            "selection_score": 0.9419198795326917
+        },
+        {
+            "topk_fraction": 1.0,
+            "macro_image_auroc": 0.8956751269246893,
+            "macro_image_ap": 0.9524519710268737,
+            "selection_score": 0.9240635489757816
+        }
+    ],
+    "holdout_macro": {
+        "max_image_auroc": 0.9117304651688654,
+        "topk_image_auroc": 0.9732812404075976,
+        "max_image_ap": 0.9515981678895332,
+        "topk_image_ap": 0.9870974431467396
+    },
+    "holdout_category_results": [
+        {
+            "category": "bottle",
+            "max_image_auroc": 0.986842105263158,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.013157894736842035,
+            "max_image_ap": 0.995892451155609,
+            "topk_image_ap": 1.0,
+            "image_ap_delta": 0.004107548844391018
+        },
+        {
+            "category": "cable",
+            "max_image_auroc": 0.791948051948052,
+            "topk_image_auroc": 0.9755844155844156,
+            "image_auroc_delta": 0.1836363636363636,
+            "max_image_ap": 0.8474479165184188,
+            "topk_image_ap": 0.9854701564363728,
+            "image_ap_delta": 0.13802223991795404
+        },
+        {
+            "category": "capsule",
+            "max_image_auroc": 0.821969696969697,
+            "topk_image_auroc": 0.9318181818181818,
+            "image_auroc_delta": 0.10984848484848475,
+            "max_image_ap": 0.9534654772279997,
+            "topk_image_ap": 0.9844298579742212,
+            "image_ap_delta": 0.030964380746221543
+        },
+        {
+            "category": "carpet",
+            "max_image_auroc": 0.9978213507625272,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.002178649237472796,
+            "max_image_ap": 0.9993203641351788,
+            "topk_image_ap": 0.9999999999999998,
+            "image_ap_delta": 0.0006796358648210044
+        },
+        {
+            "category": "grid",
+            "max_image_auroc": 0.9694570135746605,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.03054298642533948,
+            "max_image_ap": 0.9875387086497038,
+            "topk_image_ap": 1.0,
+            "image_ap_delta": 0.012461291350296166
+        },
+        {
+            "category": "hazelnut",
+            "max_image_auroc": 0.9593253968253969,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.04067460317460314,
+            "max_image_ap": 0.9727240972914402,
+            "topk_image_ap": 1.0,
+            "image_ap_delta": 0.02727590270855984
+        },
+        {
+            "category": "leather",
+            "max_image_auroc": 0.9990601503759399,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.0009398496240601295,
+            "max_image_ap": 0.9996867167919802,
+            "topk_image_ap": 1.0,
+            "image_ap_delta": 0.0003132832080198211
+        },
+        {
+            "category": "metal_nut",
+            "max_image_auroc": 0.9189560439560439,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.08104395604395609,
+            "max_image_ap": 0.9566611823629783,
+            "topk_image_ap": 1.0000000000000002,
+            "image_ap_delta": 0.043338817637021965
+        },
+        {
+            "category": "pill",
+            "max_image_auroc": 0.9139705882352941,
+            "topk_image_auroc": 0.9764705882352941,
+            "image_auroc_delta": 0.0625,
+            "max_image_ap": 0.9830392510250052,
+            "topk_image_ap": 0.9959209476066909,
+            "image_ap_delta": 0.012881696581685698
+        },
+        {
+            "category": "screw",
+            "max_image_auroc": 0.7619718309859155,
+            "topk_image_auroc": 0.7780281690140846,
+            "image_auroc_delta": 0.01605633802816908,
+            "max_image_ap": 0.8796311994423052,
+            "topk_image_ap": 0.8930569332803224,
+            "image_ap_delta": 0.013425733838017262
+        },
+        {
+            "category": "tile",
+            "max_image_auroc": 0.9764705882352941,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.02352941176470591,
+            "max_image_ap": 0.9907947449993633,
+            "topk_image_ap": 1.0000000000000002,
+            "image_ap_delta": 0.009205255000636958
+        },
+        {
+            "category": "toothbrush",
+            "max_image_auroc": 0.9323308270676692,
+            "topk_image_auroc": 1.0,
+            "image_auroc_delta": 0.06766917293233077,
+            "max_image_ap": 0.9791812865497076,
+            "topk_image_ap": 1.0,
+            "image_ap_delta": 0.020818713450292403
+        },
+        {
+            "category": "transistor",
+            "max_image_auroc": 0.8495370370370371,
+            "topk_image_auroc": 0.96875,
+            "image_auroc_delta": 0.11921296296296291,
+            "max_image_ap": 0.793820014967477,
+            "topk_image_ap": 0.9568831590366053,
+            "image_ap_delta": 0.16306314406912825
+        },
+        {
+            "category": "wood",
+            "max_image_auroc": 0.9699074074074074,
+            "topk_image_auroc": 0.9861111111111112,
+            "image_auroc_delta": 0.01620370370370372,
+            "max_image_ap": 0.9898287277092226,
+            "topk_image_ap": 0.9955680955680957,
+            "image_ap_delta": 0.005739367858873079
+        },
+        {
+            "category": "zipper",
+            "max_image_auroc": 0.826388888888889,
+            "topk_image_auroc": 0.9824561403508771,
+            "image_auroc_delta": 0.1560672514619882,
+            "max_image_ap": 0.9449403795166111,
+            "topk_image_ap": 0.9951324972987867,
+            "image_ap_delta": 0.05019211778217558
+        }
+    ],
+    "split_information": [
+        {
+            "category": "bottle",
+            "total": 83,
+            "validation": 33,
+            "holdout": 50,
+            "validation_anomalies": 25,
+            "holdout_anomalies": 38
+        },
+        {
+            "category": "cable",
+            "total": 150,
+            "validation": 60,
+            "holdout": 90,
+            "validation_anomalies": 37,
+            "holdout_anomalies": 55
+        },
+        {
+            "category": "capsule",
+            "total": 132,
+            "validation": 52,
+            "holdout": 80,
+            "validation_anomalies": 43,
+            "holdout_anomalies": 66
+        },
+        {
+            "category": "carpet",
+            "total": 117,
+            "validation": 46,
+            "holdout": 71,
+            "validation_anomalies": 35,
+            "holdout_anomalies": 54
+        },
+        {
+            "category": "grid",
+            "total": 78,
+            "validation": 31,
+            "holdout": 47,
+            "validation_anomalies": 23,
+            "holdout_anomalies": 34
+        },
+        {
+            "category": "hazelnut",
+            "total": 110,
+            "validation": 44,
+            "holdout": 66,
+            "validation_anomalies": 28,
+            "holdout_anomalies": 42
+        },
+        {
+            "category": "leather",
+            "total": 124,
+            "validation": 49,
+            "holdout": 75,
+            "validation_anomalies": 36,
+            "holdout_anomalies": 56
+        },
+        {
+            "category": "metal_nut",
+            "total": 115,
+            "validation": 46,
+            "holdout": 69,
+            "validation_anomalies": 37,
+            "holdout_anomalies": 56
+        },
+        {
+            "category": "pill",
+            "total": 167,
+            "validation": 66,
+            "holdout": 101,
+            "validation_anomalies": 56,
+            "holdout_anomalies": 85
+        },
+        {
+            "category": "screw",
+            "total": 160,
+            "validation": 64,
+            "holdout": 96,
+            "validation_anomalies": 48,
+            "holdout_anomalies": 71
+        },
+        {
+            "category": "tile",
+            "total": 117,
+            "validation": 46,
+            "holdout": 71,
+            "validation_anomalies": 33,
+            "holdout_anomalies": 51
+        },
+        {
+            "category": "toothbrush",
+            "total": 42,
+            "validation": 16,
+            "holdout": 26,
+            "validation_anomalies": 11,
+            "holdout_anomalies": 19
+        },
+        {
+            "category": "transistor",
+            "total": 100,
+            "validation": 40,
+            "holdout": 60,
+            "validation_anomalies": 16,
+            "holdout_anomalies": 24
+        },
+        {
+            "category": "wood",
+            "total": 79,
+            "validation": 31,
+            "holdout": 48,
+            "validation_anomalies": 24,
+            "holdout_anomalies": 36
+        },
+        {
+            "category": "zipper",
+            "total": 151,
+            "validation": 60,
+            "holdout": 91,
+            "validation_anomalies": 47,
+            "holdout_anomalies": 72
+        }
+    ],
+    "protocol": {
+        "validation_fraction": 0.4,
+        "holdout_fraction": 0.6,
+        "random_state": 42,
+        "selection": "Mean of macro Image AUROC and Image AP"
+    }
+}

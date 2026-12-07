@@ -1,0 +1,62 @@
+{
+  "category": "transistor",
+  "method": "normal_only_adaptive_reliability_weighting",
+  "layers": [
+    "layer_3",
+    "layer_6",
+    "layer_9",
+    "layer_12"
+  ],
+  "weights": {
+    "layer_3": 0.20559990406036377,
+    "layer_6": 0.25086915493011475,
+    "layer_9": 0.27481579780578613,
+    "layer_12": 0.26871517300605774
+  },
+  "quality_scores": {
+    "layer_3": 0.3610176742076874,
+    "layer_6": 0.3311677575111389,
+    "layer_9": 0.3174923062324524,
+    "layer_12": 0.3208596706390381
+  },
+  "layer_statistics": {
+    "layer_3": {
+      "validation_mean_nn_distance": 0.41188904643058777,
+      "validation_median_nn_distance": 0.3868020474910736,
+      "random_pair_median_distance": 1.1409108638763428,
+      "normalized_normal_distance": 0.3610176742076874,
+      "memory_bank_size": 2327
+    },
+    "layer_6": {
+      "validation_mean_nn_distance": 0.43588414788246155,
+      "validation_median_nn_distance": 0.42504286766052246,
+      "random_pair_median_distance": 1.3162034749984741,
+      "normalized_normal_distance": 0.3311677575111389,
+      "memory_bank_size": 2327
+    },
+    "layer_9": {
+      "validation_mean_nn_distance": 0.4128113090991974,
+      "validation_median_nn_distance": 0.4077910780906677,
+      "random_pair_median_distance": 1.3002243041992188,
+      "normalized_normal_distance": 0.3174923062324524,
+      "memory_bank_size": 2327
+    },
+    "layer_12": {
+      "validation_mean_nn_distance": 0.39950188994407654,
+      "validation_median_nn_distance": 0.38683485984802246,
+      "random_pair_median_distance": 1.24509859085083,
+      "normalized_normal_distance": 0.3208596706390381,
+      "memory_bank_size": 2327
+    }
+  },
+  "configuration": {
+    "seed": 42,
+    "train_ratio": 0.8,
+    "sample_ratio": 0.01,
+    "temperature": 0.15,
+    "validation_images": 43,
+    "memory_images": 170,
+    "patches_per_image": 1369,
+    "feature_dimension": 768
+  }
+}

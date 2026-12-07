@@ -1,0 +1,31 @@
+# Large feature and model artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Datasets and archives
+dataset/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+
+# NumPy and generated binary data
+*.npy
+*.npz
+*.bin
+
+# Generated caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+
+# Runtime and temporary files
+*.log
+*.tmp
+.DS_Store

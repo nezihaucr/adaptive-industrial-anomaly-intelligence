@@ -1,0 +1,62 @@
+{
+  "category": "wood",
+  "method": "normal_only_adaptive_reliability_weighting",
+  "layers": [
+    "layer_3",
+    "layer_6",
+    "layer_9",
+    "layer_12"
+  ],
+  "weights": {
+    "layer_3": 0.2266634851694107,
+    "layer_6": 0.2775765657424927,
+    "layer_9": 0.27572768926620483,
+    "layer_12": 0.2200322449207306
+  },
+  "quality_scores": {
+    "layer_3": 0.47270992398262024,
+    "layer_6": 0.44231536984443665,
+    "layer_9": 0.44331783056259155,
+    "layer_12": 0.47716379165649414
+  },
+  "layer_statistics": {
+    "layer_3": {
+      "validation_mean_nn_distance": 0.44315075874328613,
+      "validation_median_nn_distance": 0.43949922919273376,
+      "random_pair_median_distance": 0.9374687671661377,
+      "normalized_normal_distance": 0.47270992398262024,
+      "memory_bank_size": 2696
+    },
+    "layer_6": {
+      "validation_mean_nn_distance": 0.5160523653030396,
+      "validation_median_nn_distance": 0.5148846507072449,
+      "random_pair_median_distance": 1.1667066812515259,
+      "normalized_normal_distance": 0.44231536984443665,
+      "memory_bank_size": 2696
+    },
+    "layer_9": {
+      "validation_mean_nn_distance": 0.5295848250389099,
+      "validation_median_nn_distance": 0.5353090167045593,
+      "random_pair_median_distance": 1.1945940256118774,
+      "normalized_normal_distance": 0.44331783056259155,
+      "memory_bank_size": 2696
+    },
+    "layer_12": {
+      "validation_mean_nn_distance": 0.4879256784915924,
+      "validation_median_nn_distance": 0.48664185404777527,
+      "random_pair_median_distance": 1.0225536823272705,
+      "normalized_normal_distance": 0.47716379165649414,
+      "memory_bank_size": 2696
+    }
+  },
+  "configuration": {
+    "seed": 42,
+    "train_ratio": 0.8,
+    "sample_ratio": 0.01,
+    "temperature": 0.15,
+    "validation_images": 50,
+    "memory_images": 197,
+    "patches_per_image": 1369,
+    "feature_dimension": 768
+  }
+}

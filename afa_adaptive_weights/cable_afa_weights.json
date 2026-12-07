@@ -1,0 +1,62 @@
+{
+  "category": "cable",
+  "method": "normal_only_adaptive_reliability_weighting",
+  "layers": [
+    "layer_3",
+    "layer_6",
+    "layer_9",
+    "layer_12"
+  ],
+  "weights": {
+    "layer_3": 0.20863988995552063,
+    "layer_6": 0.293276846408844,
+    "layer_9": 0.27990639209747314,
+    "layer_12": 0.218176931142807
+  },
+  "quality_scores": {
+    "layer_3": 0.4040171504020691,
+    "layer_6": 0.3529410660266876,
+    "layer_9": 0.3599403500556946,
+    "layer_12": 0.3973126709461212
+  },
+  "layer_statistics": {
+    "layer_3": {
+      "validation_mean_nn_distance": 0.4703975319862366,
+      "validation_median_nn_distance": 0.4591078460216522,
+      "random_pair_median_distance": 1.1643009185791016,
+      "normalized_normal_distance": 0.4040171504020691,
+      "memory_bank_size": 2450
+    },
+    "layer_6": {
+      "validation_mean_nn_distance": 0.4712638854980469,
+      "validation_median_nn_distance": 0.4628099501132965,
+      "random_pair_median_distance": 1.3352481126785278,
+      "normalized_normal_distance": 0.3529410660266876,
+      "memory_bank_size": 2450
+    },
+    "layer_9": {
+      "validation_mean_nn_distance": 0.46846526861190796,
+      "validation_median_nn_distance": 0.46427178382873535,
+      "random_pair_median_distance": 1.3015080690383911,
+      "normalized_normal_distance": 0.3599403500556946,
+      "memory_bank_size": 2450
+    },
+    "layer_12": {
+      "validation_mean_nn_distance": 0.4956778883934021,
+      "validation_median_nn_distance": 0.49202385544776917,
+      "random_pair_median_distance": 1.247576355934143,
+      "normalized_normal_distance": 0.3973126709461212,
+      "memory_bank_size": 2450
+    }
+  },
+  "configuration": {
+    "seed": 42,
+    "train_ratio": 0.8,
+    "sample_ratio": 0.01,
+    "temperature": 0.15,
+    "validation_images": 45,
+    "memory_images": 179,
+    "patches_per_image": 1369,
+    "feature_dimension": 768
+  }
+}
